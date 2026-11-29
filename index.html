@@ -427,8 +427,8 @@ document.querySelectorAll("[data-category]").forEach(btn => btn.addEventListener
 (async function init() {
   if(!window.supabase || !window.supabase.createClient) {
     $("jobList").innerHTML = '<div class="empty"><strong>সংযোগ তৈরি হয়নি</strong>ইন্টারনেট সংযোগ পরীক্ষা করে পেজটি আবার খুলুন।</div>'; return;
-  }
-  if(!SUPABASE_PUBLISHABLE_KEY || SUPABASE_PUBLISHABLE_KEY === "sb_publishable_WxsInKCsVK2p1tENEMG2zw_I9Cr1vit) {
+  }খ
+  if(!SUPABASE_PUBLISHABLE_KEY || SUPABASE_PUBLISHABLE_KEY === "sb_publishable_WxsInKCsVK2p1tENEMG2zw_I9Cr1vit") {
     $("jobList").innerHTML = '<div class="empty"><strong>একটি ছোট সেটআপ বাকি আছে</strong>কোডের SUPABASE_PUBLISHABLE_KEY লাইনে আপনার Publishable Key বসান। Secret key ব্যবহার করবেন না।</div>';
     return;
   }
