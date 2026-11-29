@@ -1,114 +1,446 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bn">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Discover job opportunities across Bangladesh with Job Finder BD. Check employer details and apply through official links.">
-<title>Job Finder BD — Find Your Next Opportunity</title>
-<style>
-:root{--navy:#10233f;--blue:#2563eb;--cyan:#0ea5e9;--ink:#172033;--muted:#64748b;--line:#e5eaf1;--bg:#f6f8fc;--white:#fff;--green:#0f9f6e;--shadow:0 12px 35px #13294b12}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer;border:0}.wrap{max-width:1160px;margin:auto;padding:0 22px}
-.topbar{background:#0b1930;color:#cbd5e1;font-size:12px;padding:9px 0}.topbar .wrap{display:flex;justify-content:space-between;gap:14px}
-header{background:white;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;font-size:20px;letter-spacing:-.6px;color:var(--navy)}.logo{width:39px;height:39px;border-radius:12px;background:linear-gradient(135deg,#2563eb,#0ea5e9);display:grid;place-items:center;color:white;font-weight:900}.navlinks{display:flex;gap:25px;color:#475569;font-size:14px;font-weight:600}.navlinks a:hover{color:var(--blue)}.nav-actions{display:flex;gap:10px}.btn{padding:11px 17px;border-radius:10px;font-weight:700;font-size:13px}.btn-outline{background:white;border:1px solid var(--line);color:var(--navy)}.btn-primary{background:var(--blue);color:white;box-shadow:0 5px 14px #2563eb30}.btn-primary:hover{background:#1d4ed8}.menu{display:none;background:white;font-size:23px}
-.hero{background:radial-gradient(circle at 85% 15%,#2563eb55,transparent 30%),linear-gradient(120deg,#0b1930,#122e55 68%,#0c4770);color:white;padding:70px 0 82px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#b9d8ff;background:#ffffff12;border:1px solid #ffffff25;border-radius:30px;padding:8px 13px;font-size:12px;font-weight:700}.dot{width:7px;height:7px;background:#36d399;border-radius:50%}.hero h1{font-size:clamp(38px,5vw,58px);line-height:1.08;letter-spacing:-2px;margin:20px 0 15px;max-width:620px}.hero h1 span{color:#72c8ff}.hero p{color:#c5d4e8;line-height:1.7;max-width:550px;margin:0 0 26px}.searchbox{background:white;border-radius:15px;padding:9px;display:grid;grid-template-columns:1.2fr 1fr auto;gap:7px;box-shadow:0 20px 45px #0003}.field{display:flex;align-items:center;gap:9px;padding:0 10px;color:#94a3b8}.field input,.field select{width:100%;border:0;outline:0;color:#263449;background:transparent;padding:12px 0;min-width:0}.searchbox button{padding:0 23px;border-radius:10px;background:var(--blue);color:white;font-weight:750}.hero-note{font-size:12px;color:#a9bdd5;margin-top:13px}.hero-art{position:relative;min-height:300px;display:grid;place-items:center}.orbit{width:290px;height:290px;border:1px solid #ffffff2b;border-radius:50%;display:grid;place-items:center;position:relative}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #ffffff20;border-radius:50%;inset:28px}.orbit:after{inset:58px}.briefcase{width:145px;height:120px;background:linear-gradient(145deg,#fff,#dbeafe);border-radius:20px;box-shadow:0 25px 50px #0004;display:grid;place-items:center;color:#2563eb;font-size:55px;transform:rotate(-8deg)}.float-card{position:absolute;background:white;color:var(--ink);border-radius:13px;padding:13px 16px;box-shadow:var(--shadow);font-size:12px}.float-card b{display:block;font-size:14px;margin-bottom:3px}.fc1{top:35px;right:0}.fc2{bottom:25px;left:0}.section{padding:58px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:25px}.kicker{color:var(--blue);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1.2px}.section h2{font-size:29px;letter-spacing:-.8px;margin:7px 0}.sub{color:var(--muted);font-size:14px;line-height:1.6}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-28px;position:relative}.stat{background:white;border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:var(--shadow)}.stat strong{display:block;font-size:25px;color:var(--navy)}.stat span{font-size:12px;color:var(--muted)}
-.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.cat{background:white;border:1px solid var(--line);border-radius:14px;padding:19px;transition:.2s}.cat:hover,.job:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.cat-icon{width:42px;height:42px;border-radius:12px;background:#eff6ff;color:var(--blue);display:grid;place-items:center;font-size:20px;margin-bottom:13px}.cat b{display:block;font-size:14px}.cat span{font-size:12px;color:var(--muted)}
-.jobs-layout{display:grid;grid-template-columns:1fr 270px;gap:22px}.job-list{display:grid;gap:13px}.job{background:white;border:1px solid var(--line);border-radius:14px;padding:19px;display:flex;gap:15px;transition:.2s}.company-logo{width:49px;height:49px;border-radius:13px;background:#eff6ff;color:#2563eb;display:grid;place-items:center;font-weight:850;flex-shrink:0}.job-main{flex:1;min-width:0}.job h3{margin:0 0 5px;font-size:16px}.company{font-size:12px;color:#64748b}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.tag{font-size:11px;padding:6px 9px;background:#f1f5f9;border-radius:6px;color:#475569}.tag.green{background:#e9fbf3;color:#087d54}.job-side{text-align:right;display:flex;flex-direction:column;justify-content:space-between;align-items:end;min-width:105px}.salary{font-weight:800;font-size:13px;color:#0f766e}.posted{font-size:11px;color:#94a3b8}.sidebox{background:white;border:1px solid var(--line);border-radius:14px;padding:19px;height:max-content}.sidebox h3{font-size:15px;margin:0 0 13px}.sidebox p{font-size:12px;color:var(--muted);line-height:1.6}.sidebox .btn{display:block;text-align:center;margin-top:12px}.empty{padding:35px;text-align:center;color:var(--muted);background:white;border:1px dashed #cbd5e1;border-radius:14px}
-.cta{background:linear-gradient(110deg,#1d4ed8,#0e7490);color:white;border-radius:20px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:20px}.cta h2{margin:0 0 8px;font-size:25px}.cta p{margin:0;color:#dbeafe;font-size:13px}.cta .btn{background:white;color:#1d4ed8;white-space:nowrap}
-footer{background:#0b1930;color:#cbd5e1;padding:42px 0 22px;margin-top:55px}.footgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:35px}.footgrid h4{color:white;margin:0 0 13px}.footgrid p,.footgrid a{font-size:12px;line-height:1.9;color:#9fb0c7;display:block}.copyright{border-top:1px solid #ffffff1c;margin-top:30px;padding-top:18px;font-size:11px;color:#8295ae}
-.modal-back{position:fixed;inset:0;background:#061329a8;display:none;place-items:center;z-index:20;padding:18px}.modal{background:white;border-radius:18px;width:min(560px,100%);max-height:90vh;overflow:auto;padding:25px}.modal-head{display:flex;justify-content:space-between;align-items:center}.modal-head h2{margin:0}.close{background:#f1f5f9;border-radius:8px;padding:7px 10px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}.formgrid label{font-size:11px;font-weight:700;color:#475569}.formgrid input,.formgrid select{width:100%;padding:11px;border:1px solid var(--line);border-radius:8px;margin-top:6px;outline-color:var(--blue)}.span2{grid-column:span 2}.formgrid button{grid-column:span 2}
-.admin{display:none;position:fixed;inset:0;background:#f6f8fc;z-index:30;overflow:auto}.adminbar{background:#0b1930;color:white;padding:17px 24px;display:flex;justify-content:space-between;align-items:center}.adminbody{max-width:1100px;margin:30px auto;padding:0 20px}.admincards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0}.admincard,.adminpanel{background:white;border:1px solid var(--line);border-radius:13px;padding:18px}.admincard strong{font-size:27px;display:block}.adminpanel{margin-top:15px}.adminpanel h3{margin-top:0}.adminrow{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:13px}.adminrow button{background:#fee2e2;color:#991b1b;border-radius:7px;padding:6px 9px}
-.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#10233f;color:white;padding:12px 18px;border-radius:10px;display:none;z-index:50;font-size:13px}
-@media(max-width:800px){.navlinks{display:none}.menu{display:block}.hero-grid{grid-template-columns:1fr}.hero-art{display:none}.stats{grid-template-columns:repeat(2,1fr)}.categories{grid-template-columns:repeat(2,1fr)}.jobs-layout{grid-template-columns:1fr}.sidebox{display:none}.footgrid{grid-template-columns:1fr 1fr}.footgrid>div:first-child{grid-column:span 2}}
-@media(max-width:540px){.topbar .wrap{font-size:10px}.nav{height:65px}.brand{font-size:17px}.nav-actions .btn-outline{display:none}.hero{padding:48px 0 60px}.searchbox{grid-template-columns:1fr}.searchbox button{padding:14px}.section{padding:42px 0}.stats{gap:8px}.stat{padding:14px}.stat strong{font-size:21px}.categories{gap:9px}.cat{padding:14px}.job{padding:14px;gap:10px}.job-side{min-width:85px}.job h3{font-size:14px}.cta{display:block;padding:25px}.cta .btn{display:inline-block;margin-top:17px}.formgrid{grid-template-columns:1fr}.span2,.formgrid button{grid-column:span 1}.footgrid{grid-template-columns:1fr}.footgrid>div:first-child{grid-column:auto}.admincards{grid-template-columns:1fr}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>Job Finder BD | বাংলাদেশের চাকরির খোঁজ</title>
+  <meta name="description" content="বাংলাদেশের চাকরির বিজ্ঞপ্তি খুঁজুন — Job Finder BD">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <style>
+    :root{--bg:#f4f7fb;--ink:#142033;--muted:#68758a;--navy:#101827;--blue:#315efb;--cyan:#16b8a6;--line:#e5eaf2;--white:#fff;--shadow:0 16px 45px rgba(16,24,39,.08)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+    button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{width:min(1120px,92%);margin:auto}
+    header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 5px 24px #08101f33}
+    .nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none;font-weight:900;letter-spacing:.4px;font-size:19px}
+    .brandmark{width:39px;height:39px;border-radius:13px;background:linear-gradient(135deg,#3e6bff,#18c5ad);display:grid;place-items:center;font-weight:1000;font-size:19px}
+    .nav-actions{display:flex;gap:10px;align-items:center}.nav-link{color:#d8e1f2;text-decoration:none;font-size:14px;padding:10px 12px}.btn{border:0;border-radius:11px;padding:11px 16px;font-weight:800}.btn-primary{background:linear-gradient(135deg,#416cff,#3154e8);color:#fff;box-shadow:0 7px 18px #315efb35}.btn-light{background:#fff;color:#17243a}.btn-outline{background:transparent;color:#fff;border:1px solid #526078}
+    .hero{background:radial-gradient(circle at 80% 15%,#2856a7 0,transparent 30%),linear-gradient(120deg,#101827,#172d4e);color:#fff;padding:72px 0 78px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#a9f0e4;background:#ffffff12;border:1px solid #ffffff22;padding:8px 12px;border-radius:99px;font-size:12px;font-weight:800;letter-spacing:.7px}
+    h1{font-size:clamp(34px,5vw,57px);line-height:1.08;margin:20px 0 16px;letter-spacing:-1.5px}.hero p{color:#c4d0e3;line-height:1.75;max-width:600px;margin:0 0 27px}
+    .searchbox{background:#fff;border-radius:17px;padding:10px;display:grid;grid-template-columns:1fr 1fr auto;gap:8px;box-shadow:0 15px 45px #050c1b55}.searchbox input{border:0;outline:0;padding:13px;color:#17243a;min-width:0}.searchbox .btn{padding:0 22px}
+    .hero-card{background:#ffffff12;border:1px solid #ffffff20;border-radius:25px;padding:25px;backdrop-filter:blur(8px)}.hero-card h3{margin:0 0 17px;font-size:17px}.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{background:#ffffff10;border-radius:16px;padding:17px}.stat strong{display:block;font-size:27px;color:#fff}.stat span{font-size:12px;color:#c3d2e8}
+    .section{padding:48px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:22px}.section-head h2{font-size:27px;margin:0 0 7px}.section-head p{margin:0;color:var(--muted);font-size:14px}.category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.category{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;text-align:left;box-shadow:0 5px 18px #18294306;transition:.2s}.category:hover{transform:translateY(-3px);border-color:#b8c8ff}.category .emoji{font-size:25px}.category strong{display:block;margin:10px 0 4px}.category small{color:var(--muted)}
+    .jobs-layout{display:grid;grid-template-columns:1fr 290px;gap:22px;align-items:start}.job-list{display:grid;gap:13px}.job-card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:20px;box-shadow:0 5px 18px #18294306}.job-top{display:flex;justify-content:space-between;gap:15px}.company-logo{width:47px;height:47px;border-radius:14px;background:#edf2ff;color:#315efb;display:grid;place-items:center;font-weight:900;font-size:18px;flex:none}.job-main{display:flex;gap:13px;min-width:0}.job-card h3{margin:1px 0 6px;font-size:17px}.company{color:#647187;font-size:13px}.job-meta{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0;color:#647187;font-size:12px}.tag{background:#f1f4fa;border-radius:99px;padding:6px 10px}.tag.green{background:#e7faf5;color:#087c67}.job-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid #eef1f6;padding-top:13px}.salary{font-weight:900;color:#17243a}.text-btn{border:0;background:transparent;color:#315efb;font-weight:800;padding:8px}.side-card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:20px;position:sticky;top:94px}.side-card h3{margin:0 0 9px}.side-card p{font-size:13px;line-height:1.7;color:var(--muted)}.empty{background:#fff;border:1px dashed #cbd5e1;border-radius:17px;padding:38px 20px;text-align:center;color:var(--muted)}.empty strong{display:block;color:#26354b;margin-bottom:7px}
+    footer{background:#101827;color:#b9c5d8;padding:28px 0;margin-top:30px;font-size:13px}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .modal-backdrop{display:none;position:fixed;inset:0;background:#07101dcc;z-index:50;padding:18px;overflow:auto;align-items:center;justify-content:center}.modal-backdrop.show{display:flex}.modal{background:#fff;border-radius:20px;width:min(620px,100%);padding:24px;box-shadow:var(--shadow);max-height:92vh;overflow:auto}.modal.wide{width:min(900px,100%)}.modal-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}.modal-head h2{margin:0;font-size:22px}.close{border:0;background:#eef2f7;border-radius:10px;width:36px;height:36px;font-size:20px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:grid;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:13px;font-weight:800;color:#344258}.field input,.field select,.field textarea{width:100%;border:1px solid #dce3ed;border-radius:10px;padding:11px 12px;outline:0;background:#fff}.field input:focus,.field select:focus,.field textarea:focus{border-color:#6b8aff;box-shadow:0 0 0 3px #315efb14}.field textarea{min-height:95px;resize:vertical}.form-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:18px}.hint{font-size:12px;color:var(--muted);line-height:1.6}.admin-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:17px}.admin-stat{background:#f3f6fb;padding:14px;border-radius:13px}.admin-stat strong{display:block;font-size:23px}.admin-stat span{font-size:12px;color:var(--muted)}.admin-table-wrap{overflow:auto}.admin-table{width:100%;border-collapse:collapse;font-size:13px}.admin-table th,.admin-table td{padding:12px 10px;border-bottom:1px solid #edf0f5;text-align:left;white-space:nowrap}.admin-table th{color:#647187}.small-btn{border:0;border-radius:8px;padding:7px 9px;font-size:12px;font-weight:800;margin:2px}.approve{background:#e6faf3;color:#087c67}.edit{background:#edf2ff;color:#315efb}.delete{background:#fff0f0;color:#c63e3e}.status{font-size:11px;font-weight:900;border-radius:99px;padding:5px 8px;background:#fff3d9;color:#946000}.status.published{background:#e6faf3;color:#087c67}
+    .toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#142033;color:#fff;padding:12px 18px;border-radius:12px;z-index:100;box-shadow:var(--shadow);transition:.25s;max-width:90%;text-align:center;font-size:13px}.toast.show{opacity:1;transform:translate(-50%,0)}.loading{padding:24px;text-align:center;color:var(--muted)}
+    @media(max-width:800px){.hero-grid{grid-template-columns:1fr}.hero-card{max-width:480px}.jobs-layout{grid-template-columns:1fr}.side-card{position:static}.category-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:560px){.nav{height:65px}.nav-link{display:none}.brand{font-size:16px}.brandmark{width:35px;height:35px}.nav-actions{gap:6px}.nav-actions .btn{padding:9px 11px;font-size:12px}.hero{padding:52px 0}.searchbox{grid-template-columns:1fr}.searchbox input{padding:12px}.searchbox .btn{padding:13px}.section{padding:35px 0}.section-head h2{font-size:23px}.category{padding:14px}.job-card{padding:16px}.job-bottom{align-items:flex-start;flex-direction:column}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.admin-stats{grid-template-columns:1fr 1fr}.modal{padding:18px}}
+  </style>
 </head>
 <body>
-<div class="topbar"><div class="wrap"><span>Bangladesh's opportunity platform</span><span>Find trusted opportunities. Build your future.</span></div></div>
-<header><div class="wrap nav">
-<a class="brand" href="#"><span class="logo">JF</span> JOB FINDER <span style="color:#2563eb">BD</span></a>
-<nav class="navlinks"><a href="#jobs">Find Jobs</a><a href="#categories">Categories</a><a href="#how">Career Resources</a><a href="#about">About</a></nav>
-<div class="nav-actions"><button class="btn btn-outline" onclick="openAdminLogin()">Admin</button><button class="btn btn-primary" onclick="openPost()">Post a Job</button></div>
-<button class="menu" onclick="toast('Use the section links by scrolling the page.')">☰</button>
-</div></header>
-<main id="mainSite">
-<section class="hero"><div class="wrap hero-grid"><div>
-<div class="eyebrow"><span class="dot"></span> CAREER OPPORTUNITIES ACROSS BANGLADESH</div>
-<h1>Find work that<br><span>moves you forward.</span></h1>
-<p>Explore job opportunities from trusted employers, discover roles that match your skills, and take your next career step with confidence.</p>
-<div class="searchbox"><div class="field">⌕ <input id="keyword" placeholder="Job title, company or keyword"></div><div class="field">⌖ <select id="location"><option value="">All locations</option><option>Dhaka</option><option>Chattogram</option><option>Gopalganj</option><option>Jashore</option><option>Khulna</option><option>Rajshahi</option><option>Sylhet</option><option>Remote</option></select></div><button onclick="searchJobs()">Search jobs →</button></div>
-<div class="hero-note">Free to use • Clear job details • Report suspicious listings</div>
-</div><div class="hero-art"><div class="orbit"><div class="briefcase">▣</div></div><div class="float-card fc1"><b>New opportunities</b><span>Explore roles every week</span></div><div class="float-card fc2"><b>Career starts here</b><span>Small steps. Big futures.</span></div></div></div></section>
-<div class="wrap"><div class="stats"><div class="stat"><strong id="statJobs">00</strong><span>Published listings</span></div><div class="stat"><strong>64</strong><span>Districts covered</span></div><div class="stat"><strong>100%</strong><span>Free for job seekers</span></div><div class="stat"><strong>24/7</strong><span>Explore opportunities</span></div></div></div>
-<section class="section" id="categories"><div class="wrap"><div class="section-head"><div><div class="kicker">Explore opportunities</div><h2>Find jobs by category</h2><div class="sub">Start with the type of work that fits your goals.</div></div></div>
-<div class="categories">
-<a class="cat" href="#jobs" onclick="setCategory('Government')"><div class="cat-icon">▤</div><b>Government</b><span>Public sector opportunities</span></a>
-<a class="cat" href="#jobs" onclick="setCategory('Private')"><div class="cat-icon">▣</div><b>Private Sector</b><span>Companies and businesses</span></a>
-<a class="cat" href="#jobs" onclick="setCategory('Entry Level')"><div class="cat-icon">✦</div><b>Entry Level</b><span>Start your career</span></a>
-<a class="cat" href="#jobs" onclick="setCategory('Part-time')"><div class="cat-icon">◷</div><b>Part-time</b><span>Flexible opportunities</span></a>
-</div></div></section>
-<section class="section" id="jobs" style="padding-top:10px"><div class="wrap"><div class="section-head"><div><div class="kicker">Recently added</div><h2>Featured job opportunities</h2><div class="sub">Listings are reviewed before publication. Always verify the employer before applying.</div></div><a href="#jobs" style="font-size:13px;color:#2563eb;font-weight:700" onclick="clearFilters()">View all jobs →</a></div>
-<div class="jobs-layout"><div class="job-list" id="jobList"></div><aside class="sidebox"><h3>Are you an employer?</h3><p>Reach relevant candidates by sharing a clear, complete job announcement. Listings are subject to review before publication.</p><button class="btn btn-primary" style="width:100%" onclick="openPost()">Submit a vacancy</button><hr style="border:0;border-top:1px solid var(--line);margin:20px 0"><h3>Job seeker tip</h3><p>Never pay money to secure a job. Verify the employer's official website and contact information before sharing personal documents.</p></aside></div>
-</div></section>
-<section class="section" id="how"><div class="wrap"><div class="cta"><div><h2>Your next opportunity starts with one search.</h2><p>Explore roles, compare requirements and apply through the employer's official channel.</p></div><a class="btn" href="#jobs">Explore jobs →</a></div></div></section>
-<section class="section" id="about" style="padding-bottom:0"><div class="wrap"><div class="kicker">Our promise</div><h2>Clear information. Safer job search.</h2><p class="sub" style="max-width:760px">Job Finder BD is designed to make job information easier to discover. We aim to publish transparent listings with employer details, qualifications, salary information where available, deadlines and original application links. A listing is not a guarantee of employment or an endorsement unless its verification status is explicitly stated.</p></div></section>
-</main>
-<footer><div class="wrap"><div class="footgrid"><div><a class="brand" href="#" style="color:white"><span class="logo">JF</span> JOB FINDER BD</a><p>Helping people across Bangladesh discover meaningful work and make informed career decisions.</p></div><div><h4>For job seekers</h4><a href="#jobs">Browse jobs</a><a href="#categories">Job categories</a><a href="#how">Career tips</a></div><div><h4>For employers</h4><a href="#" onclick="openPost()">Submit a vacancy</a><a href="#about">Posting guidelines</a><a href="#about">Contact</a></div></div><div class="copyright">© 2026 Job Finder BD. Check every vacancy with the employer. Never pay money to get a job.</div></div></footer>
-<div class="modal-back" id="postModal"><div class="modal"><div class="modal-head"><h2>Submit a job listing</h2><button class="close" onclick="closeModal('postModal')">✕</button></div><p class="sub">Your submission will be saved as pending in this demo. An admin should verify it before publishing.</p><div class="formgrid">
-<label>Job title<input id="pTitle" placeholder="e.g. Sales Executive"></label><label>Company<input id="pCompany" placeholder="Company name"></label>
-<label>Location<input id="pLocation" placeholder="e.g. Dhaka"></label><label>Category<select id="pCategory"><option>Private</option><option>Government</option><option>Entry Level</option><option>Part-time</option></select></label>
-<label>Salary<input id="pSalary" placeholder="e.g. Negotiable"></label><label>Qualification<input id="pQual" placeholder="e.g. HSC"></label>
-<label>Deadline<input id="pDeadline" type="date"></label><label>Official application URL (optional)<input id="pUrl" type="url" placeholder="https://employer-site.com/apply"></label>
-<label class="span2">Job description<input id="pDesc" placeholder="Responsibilities and requirements"></label><p class="sub span2">Only enter an official employer or recruitment link. If no valid link is provided, the Apply button will not appear.</p>
-<button class="btn btn-primary" onclick="submitJob()">Submit for review</button></div></div></div>
-<div class="modal-back" id="detailsModal"><div class="modal"><div class="modal-head"><h2 id="detailTitle">Job details</h2><button class="close" onclick="closeModal('detailsModal')">✕</button></div><div id="detailContent" class="sub" style="margin:16px 0"></div><div id="detailActions"></div></div></div>
-<div class="modal-back" id="adminLogin"><div class="modal"><div class="modal-head"><h2>Admin access</h2><button class="close" onclick="closeModal('adminLogin')">✕</button></div><p class="sub">Prototype only: this password is visible in the page source and is NOT secure. Admin actions and listings are stored only in this browser.</p><div class="formgrid"><label class="span2">Username<input id="adminUser" value="admin"></label><label class="span2">Password<input id="adminPass" type="password" placeholder="Enter demo password"></label><button class="btn btn-primary" onclick="loginAdmin()">Sign in</button></div></div></div>
-<div class="admin" id="adminPanel"><div class="adminbar"><b>JOB FINDER BD · ADMIN</b><div><button class="btn btn-outline" onclick="closeAdmin()">Back to site</button> <button class="btn btn-primary" onclick="openPost()">Add job</button></div></div><div class="adminbody"><div class="kicker">Control center</div><h1>Admin dashboard</h1><p class="sub">Prototype dashboard. Changes are stored only in this browser and are not shared with other visitors. Do not treat this as secure production administration.</p><div class="admincards"><div class="admincard"><span class="sub">All listings</span><strong id="adminTotal">0</strong></div><div class="admincard"><span class="sub">Published</span><strong id="adminPublished">0</strong></div><div class="admincard"><span class="sub">Pending review</span><strong id="adminPending">0</strong></div></div><div class="adminpanel"><h3>Manage job listings</h3><div id="adminJobs"></div></div></div></div>
-<div class="toast" id="toast"></div>
-<script>
-// No fictional vacancies are preloaded. Existing demo/example listings are removed during migration.
-function isPlaceholderUrl(value){
-  if(!value) return false;
-  try{const h=new URL(value).hostname.toLowerCase();return h==='example.com'||h.endsWith('.example.com')||h==='example.org'||h==='example.net'||h==='localhost';}catch{return true}
-}
-function validApplicationUrl(value){
-  if(!value || isPlaceholderUrl(value)) return false;
-  try{const u=new URL(value);return u.protocol==='https:' && !!u.hostname && u.hostname.includes('.');}catch{return false}
-}
-const storedJobs=(()=>{try{return JSON.parse(localStorage.getItem('jfb_jobs')||'[]')}catch{return []}})();
-let jobs=Array.isArray(storedJobs)?storedJobs.filter(j=>j && !j.demo && !isPlaceholderUrl(j.url)):[];
-localStorage.setItem('jfb_jobs',JSON.stringify(jobs));
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#"><span class="brandmark">J</span><span>JOB FINDER <span style="color:#55d7c4">BD</span></span></a>
+    <div class="nav-actions">
+      <a class="nav-link" href="#jobs">চাকরি খুঁজুন</a>
+      <button class="btn btn-outline" id="adminOpenBtn">Admin Login</button>
+    </div>
+  </div>
+</header>
 
-function save(){localStorage.setItem("jfb_jobs",JSON.stringify(jobs))}
-function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function render(list=jobs.filter(j=>j.status==="published")){
- const el=document.getElementById("jobList");document.getElementById("statJobs").textContent=String(list.length).padStart(2,"0");
- el.innerHTML=list.length?list.map(j=>`<article class="job"><div class="company-logo">${esc((j.company||"JF").slice(0,2).toUpperCase())}</div><div class="job-main"><h3>${esc(j.title)}</h3><div class="company">${esc(j.company)} · ${esc(j.location)}</div><div class="tags"><span class="tag">${esc(j.category)}</span><span class="tag">${esc(j.qualification)}</span><span class="tag green">PUBLISHED · VERIFY DETAILS</span></div></div><div class="job-side"><div class="salary">${esc(j.salary||"Not specified")}</div><div class="posted">Deadline: ${esc(j.deadline||"Not specified")}<br><button class="btn btn-outline" style="margin-top:7px;padding:7px 10px" onclick="showDetails(${Number(j.id)})">Details</button></div></div></article>`).join(""):'<div class="empty"><b>No published vacancies yet.</b><br>We do not display fictional jobs. Please check back later, or submit a vacancy for review.</div>';
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">✦ YOUR CAREER STARTS HERE</span>
+      <h1>আপনার পছন্দের চাকরি<br>খুঁজে নিন সহজেই।</h1>
+      <p>বাংলাদেশের বিভিন্ন প্রতিষ্ঠানের চাকরির বিজ্ঞপ্তি এক জায়গায়। খুঁজুন, বিস্তারিত জানুন এবং সরাসরি আবেদন করুন।</p>
+      <div class="searchbox">
+        <input id="keyword" type="search" placeholder="পদের নাম বা প্রতিষ্ঠানের নাম">
+        <input id="location" type="search" placeholder="জেলা / লোকেশন">
+        <button class="btn btn-primary" id="searchBtn">চাকরি খুঁজুন</button>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Job Finder BD at a glance</h3>
+      <div class="stat-grid">
+        <div class="stat"><strong id="statJobs">0</strong><span>প্রকাশিত চাকরি</span></div>
+        <div class="stat"><strong>64</strong><span>জেলা কভারেজ</span></div>
+        <div class="stat"><strong>100%</strong><span>সহজ ব্যবহার</span></div>
+        <div class="stat"><strong>24/7</strong><span>অনলাইন অ্যাক্সেস</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main>
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><div><h2>ক্যাটাগরি অনুযায়ী চাকরি</h2><p>আপনার পছন্দের ক্ষেত্র বেছে নিন</p></div></div>
+      <div class="category-grid">
+        <button class="category" data-category="বেসরকারি"><span class="emoji">🏢</span><strong>বেসরকারি চাকরি</strong><small>Private Jobs</small></button>
+        <button class="category" data-category="সরকারি"><span class="emoji">🏛️</span><strong>সরকারি চাকরি</strong><small>Government Jobs</small></button>
+        <button class="category" data-category="এনজিও"><span class="emoji">🤝</span><strong>এনজিও</strong><small>NGO Jobs</small></button>
+        <button class="category" data-category="অন্যান্য"><span class="emoji">💼</span><strong>অন্যান্য</strong><small>Other Opportunities</small></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="jobs" style="padding-top:8px">
+    <div class="wrap">
+      <div class="section-head">
+        <div><h2>সাম্প্রতিক চাকরির বিজ্ঞপ্তি</h2><p>যাচাইকৃত ও প্রকাশিত চাকরির তালিকা</p></div>
+        <button class="btn btn-primary" id="refreshBtn">↻ Refresh</button>
+      </div>
+      <div class="jobs-layout">
+        <div id="jobList" class="job-list"><div class="loading">চাকরির তথ্য লোড হচ্ছে...</div></div>
+        <aside class="side-card">
+          <h3>চাকরিপ্রার্থীদের জন্য</h3>
+          <p>আবেদনের আগে প্রতিষ্ঠানের নাম, যোগ্যতা, বেতন, আবেদনের শেষ তারিখ এবং আবেদন লিংক ভালোভাবে যাচাই করুন।</p>
+          <p><b>সতর্কতা:</b> চাকরি দেওয়ার নামে কাউকে টাকা বা ব্যক্তিগত গোপন তথ্য দেবেন না।</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap footer-row"><span>© <span id="year"></span> Job Finder BD. All rights reserved.</span><span>তথ্য যাচাই করে আবেদন করুন • Stay informed, get hired.</span></div></footer>
+
+<!-- Job details -->
+<div class="modal-backdrop" id="detailsModal">
+  <div class="modal">
+    <div class="modal-head"><h2 id="detailTitle">চাকরির বিস্তারিত</h2><button class="close" data-close="detailsModal">×</button></div>
+    <div id="detailContent"></div>
+    <div class="form-actions" id="detailActions"></div>
+  </div>
+</div>
+
+<!-- Admin login -->
+<div class="modal-backdrop" id="adminLoginModal">
+  <div class="modal">
+    <div class="modal-head"><h2>Admin Login</h2><button class="close" data-close="adminLoginModal">×</button></div>
+    <p class="hint">শুধুমাত্র অনুমোদিত অ্যাডমিন অ্যাকাউন্ট দিয়ে লগইন করুন।</p>
+    <form id="loginForm">
+      <div class="field"><label for="adminEmail">Admin Email</label><input id="adminEmail" type="email" autocomplete="username" required placeholder="আপনার অ্যাডমিন ইমেইল"></div>
+      <div class="field" style="margin-top:12px"><label for="adminPassword">Password</label><input id="adminPassword" type="password" autocomplete="current-password" required placeholder="পাসওয়ার্ড"></div>
+      <div class="form-actions"><button type="submit" class="btn btn-primary" id="loginSubmit">Login</button></div>
+    </form>
+  </div>
+</div>
+
+<!-- Admin dashboard -->
+<div class="modal-backdrop" id="adminModal">
+  <div class="modal wide">
+    <div class="modal-head"><div><h2>Admin Dashboard</h2><div class="hint" id="adminEmailLabel"></div></div><button class="close" data-close="adminModal">×</button></div>
+    <div class="admin-stats">
+      <div class="admin-stat"><strong id="adminTotal">0</strong><span>মোট চাকরি</span></div>
+      <div class="admin-stat"><strong id="adminPublished">0</strong><span>প্রকাশিত</span></div>
+      <div class="admin-stat"><strong id="adminPending">0</strong><span>অপেক্ষমাণ</span></div>
+    </div>
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px">
+      <b>চাকরি পরিচালনা / Manage Jobs</b>
+      <div style="display:flex;gap:8px"><button class="btn btn-primary" id="addJobBtn">+ Add Job</button><button class="btn btn-outline" style="color:#26354b;border-color:#ccd5e2" id="logoutBtn">Logout</button></div>
+    </div>
+    <div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>পদ / প্রতিষ্ঠান</th><th>লোকেশন</th><th>স্ট্যাটাস</th><th>Action</th></tr></thead><tbody id="adminJobs"><tr><td colspan="4">লোড হচ্ছে...</td></tr></tbody></table></div>
+    <p class="hint">নতুন চাকরি প্রথমে Pending থাকবে। তথ্য যাচাই করে Publish করুন। কেবল Published চাকরিই সবার কাছে দেখা যাবে।</p>
+  </div>
+</div>
+
+<!-- Add/edit job -->
+<div class="modal-backdrop" id="jobFormModal">
+  <div class="modal">
+    <div class="modal-head"><h2 id="jobFormTitle">নতুন চাকরি যোগ করুন</h2><button class="close" data-close="jobFormModal">×</button></div>
+    <form id="jobForm">
+      <input type="hidden" id="jobId">
+      <div class="form-grid">
+        <div class="field"><label for="fTitle">পদের নাম *</label><input id="fTitle" required maxlength="160"></div>
+        <div class="field"><label for="fCompany">প্রতিষ্ঠানের নাম *</label><input id="fCompany" required maxlength="160"></div>
+        <div class="field"><label for="fLocation">লোকেশন</label><input id="fLocation" placeholder="যেমন: যশোর"></div>
+        <div class="field"><label for="fCategory">ক্যাটাগরি</label><select id="fCategory"><option value="বেসরকারি">বেসরকারি</option><option value="সরকারি">সরকারি</option><option value="এনজিও">এনজিও</option><option value="অন্যান্য">অন্যান্য</option></select></div>
+        <div class="field"><label for="fSalary">বেতন</label><input id="fSalary" placeholder="যেমন: ১২,০০০–১৮,০০০ টাকা"></div>
+        <div class="field"><label for="fType">চাকরির ধরন</label><select id="fType"><option value="Full-time">Full-time</option><option value="Part-time">Part-time</option><option value="Contractual">Contractual</option><option value="Internship">Internship</option></select></div>
+        <div class="field"><label for="fQualification">যোগ্যতা</label><input id="fQualification" placeholder="যেমন: HSC পাশ"></div>
+        <div class="field"><label for="fDeadline">আবেদনের শেষ তারিখ</label><input id="fDeadline" type="date"></div>
+        <div class="field full"><label for="fUrl">আবেদনের লিংক</label><input id="fUrl" type="url" placeholder="https://..."></div>
+        <div class="field full"><label for="fDescription">চাকরির বিবরণ</label><textarea id="fDescription"></textarea></div>
+        <div class="field full"><label for="fRequirements">অতিরিক্ত শর্ত / Requirements</label><textarea id="fRequirements"></textarea></div>
+      </div>
+      <div class="form-actions"><button type="button" class="btn" style="background:#eef2f7" data-close="jobFormModal">বাতিল</button><button type="submit" class="btn btn-primary" id="saveJobBtn">Save Job</button></div>
+    </form>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ==========================================================
+   SUPABASE CONFIGURATION
+   নিচের Publishable Key জায়গায় আপনার Supabase Publishable Key বসান।
+   Secret / service_role key কখনো এখানে বসাবেন না।
+   ========================================================== */
+const SUPABASE_URL = "https://iuibhxjxosfiqubulxba.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "PASTE_YOUR_PUBLISHABLE_KEY_HERE";
+const ADMIN_EMAIL = "sumonbiswas69m@gmail.com";
+
+const $ = (id) => document.getElementById(id);
+$("year").textContent = new Date().getFullYear();
+let db = null;
+let allJobs = [];
+let adminJobsCache = [];
+let editingId = null;
+let toastTimer = null;
+
+function toast(message) {
+  const el = $("toast");
+  el.textContent = message;
+  el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove("show"), 3200);
 }
-function showDetails(id){
- const j=jobs.find(x=>Number(x.id)===Number(id));if(!j)return;
- document.getElementById("detailTitle").textContent=j.title||"Job details";
- document.getElementById("detailContent").innerHTML=`<p><b>Employer:</b> ${esc(j.company)}</p><p><b>Location:</b> ${esc(j.location||"Not specified")}</p><p><b>Salary:</b> ${esc(j.salary||"Not specified")}</p><p><b>Qualification:</b> ${esc(j.qualification||"Not specified")}</p><p><b>Deadline:</b> ${esc(j.deadline||"Not specified")}</p><p><b>Description:</b> ${esc(j.desc||"No description provided.")}</p><p><b>Status:</b> Published on this site; independently verify the employer and vacancy.</p>`;
- document.getElementById("detailActions").innerHTML=validApplicationUrl(j.url)?`<a class="btn btn-primary" href="${esc(new URL(j.url).href)}" target="_blank" rel="noopener noreferrer">Apply on employer website ↗</a>`:'<p class="sub">No valid official application link has been provided. Contact the employer through an independently verified channel. Do not send money.</p>';
- document.getElementById("detailsModal").style.display="grid";
+function showModal(id){ $(id).classList.add("show"); }
+function hideModal(id){ $(id).classList.remove("show"); }
+document.querySelectorAll("[data-close]").forEach(btn => btn.addEventListener("click", () => hideModal(btn.dataset.close)));
+document.querySelectorAll(".modal-backdrop").forEach(bg => bg.addEventListener("click", e => { if(e.target === bg) bg.classList.remove("show"); }));
+
+function escapeHTML(value) {
+  return String(value ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
 }
-function searchJobs(){let k=document.getElementById("keyword").value.toLowerCase(),l=document.getElementById("location").value.toLowerCase();let out=jobs.filter(j=>j.status==="published"&&(!k||[j.title,j.company,j.qualification,j.category].join(" ").toLowerCase().includes(k))&&(!l||j.location.toLowerCase()===l));render(out);document.getElementById("jobs").scrollIntoView({behavior:"smooth"})}
-function setCategory(c){setTimeout(()=>{render(jobs.filter(j=>j.status==="published"&&(j.category===c||(c==="Entry Level"&&j.qualification.toLowerCase().includes("hsc")))))},0)}
-function clearFilters(){document.getElementById("keyword").value="";document.getElementById("location").value="";render()}
-function openPost(){document.getElementById("postModal").style.display="grid"}
-function closeModal(id){document.getElementById(id).style.display="none"}
-function submitJob(){
- let title=pTitle.value.trim(),company=pCompany.value.trim(),url=pUrl.value.trim();
- if(!title||!company){toast("Please add a job title and company.");return}
- if(url&&!validApplicationUrl(url)){toast("Please enter a valid HTTPS employer application link, or leave it blank.");return}
- let j={id:Date.now(),title,company,location:pLocation.value||"Not specified",category:pCategory.value,salary:pSalary.value||"Not specified",qualification:pQual.value||"Not specified",deadline:pDeadline.value,url,desc:pDesc.value,status:"pending",demo:false};
- jobs.unshift(j);save();closeModal("postModal");["pTitle","pCompany","pLocation","pSalary","pQual","pDeadline","pUrl","pDesc"].forEach(id=>document.getElementById(id).value="");toast("Submitted on this device. Pending review.");
+function safeHttpUrl(value) {
+  try {
+    const u = new URL(value);
+    return (u.protocol === "https:" || u.protocol === "http:") ? u.href : "";
+  } catch { return ""; }
 }
-function openAdminLogin(){document.getElementById("adminLogin").style.display="grid"}
-function loginAdmin(){if(adminUser.value==="admin"&&adminPass.value==="JFB-demo-2026"){closeModal("adminLogin");document.getElementById("adminPanel").style.display="block";renderAdmin()}else toast("Incorrect demo login.")}
-function renderAdmin(){let published=jobs.filter(j=>j.status==="published").length;adminTotal.textContent=jobs.length;adminPublished.textContent=published;adminPending.textContent=jobs.length-published;adminJobs.innerHTML=jobs.map(j=>`<div class="adminrow"><div><b>${esc(j.title)}</b><br><span class="sub">${esc(j.company)} · ${esc(j.status)} ${j.demo?"· demo":""}</span></div><div>${j.status==="pending"?`<button onclick="approve(${j.id})" style="background:#dcfce7;color:#166534">Approve</button> `:""}<button onclick="removeJob(${j.id})">Delete</button></div></div>`).join("")||"No listings yet."}
-function approve(id){let j=jobs.find(x=>x.id===id);if(j){j.status="published";save();renderAdmin();render();toast("Published on this browser only. Verify the vacancy first.")}}
-function removeJob(id){if(confirm("Delete this listing?")){jobs=jobs.filter(x=>x.id!==id);save();renderAdmin();render()}}
-function closeAdmin(){document.getElementById("adminPanel").style.display="none"}
-function toast(msg){let t=document.getElementById("toast");t.textContent=msg;t.style.display="block";setTimeout(()=>t.style.display="none",2800)}
-render();
+function dateText(value) {
+  if(!value) return "উল্লেখ নেই";
+  const d = new Date(value + (String(value).length === 10 ? "T00:00:00" : ""));
+  if(Number.isNaN(d.getTime())) return escapeHTML(value);
+  return d.toLocaleDateString("bn-BD", {year:"numeric",month:"long",day:"numeric"});
+}
+function isAdminUser(user) {
+  return !!user && (user.email || "").toLowerCase() === ADMIN_EMAIL.toLowerCase();
+}
+function requireDb() {
+  if(!db) throw new Error("Supabase সেটআপ সম্পূর্ণ হয়নি। Publishable Key বসিয়ে আবার চেষ্টা করুন।");
+}
+function mapJob(row) { return row; }
+
+async function loadPublicJobs() {
+  if(!db) {
+    $("jobList").innerHTML = '<div class="empty"><strong>ওয়েবসাইট সেটআপ বাকি আছে</strong>Supabase Publishable Key বসানোর পর চাকরির তালিকা দেখা যাবে।</div>';
+    $("statJobs").textContent = "0";
+    return;
+  }
+  $("jobList").innerHTML = '<div class="loading">চাকরির তথ্য লোড হচ্ছে...</div>';
+  const {data,error} = await db.from("jobs").select("*").eq("status","published").order("created_at",{ascending:false});
+  if(error) {
+    $("jobList").innerHTML = '<div class="empty"><strong>তথ্য লোড করা যায়নি</strong>'+escapeHTML(error.message)+'</div>';
+    return;
+  }
+  allJobs = (data || []).map(mapJob);
+  $("statJobs").textContent = allJobs.length.toLocaleString("bn-BD");
+  renderJobs();
+}
+function renderJobs() {
+  const keyword = $("keyword").value.trim().toLowerCase();
+  const location = $("location").value.trim().toLowerCase();
+  const filtered = allJobs.filter(job => {
+    const text = [job.title,job.company,job.category,job.description,job.qualification].join(" ").toLowerCase();
+    const loc = String(job.location || "").toLowerCase();
+    return (!keyword || text.includes(keyword)) && (!location || loc.includes(location));
+  });
+  if(!filtered.length) {
+    $("jobList").innerHTML = '<div class="empty"><strong>এখনো কোনো প্রকাশিত চাকরি পাওয়া যায়নি</strong>আপনার অনুসন্ধানের সঙ্গে মেলে এমন বিজ্ঞপ্তি নেই। পরে আবার দেখুন।</div>';
+    return;
+  }
+  $("jobList").innerHTML = filtered.map(job => `
+    <article class="job-card">
+      <div class="job-top">
+        <div class="job-main">
+          <div class="company-logo">${escapeHTML((job.company || "J").trim().charAt(0).toUpperCase())}</div>
+          <div style="min-width:0"><h3>${escapeHTML(job.title)}</h3><div class="company">${escapeHTML(job.company)}</div></div>
+        </div>
+        <span class="tag green">${escapeHTML(job.category || "চাকরি")}</span>
+      </div>
+      <div class="job-meta">
+        <span class="tag">📍 ${escapeHTML(job.location || "লোকেশন উল্লেখ নেই")}</span>
+        <span class="tag">💼 ${escapeHTML(job.job_type || "চাকরির ধরন উল্লেখ নেই")}</span>
+        <span class="tag">📅 শেষ তারিখ: ${dateText(job.deadline)}</span>
+      </div>
+      <div class="job-bottom"><span class="salary">${escapeHTML(job.salary || "বেতন আলোচনা সাপেক্ষে")}</span><button class="text-btn" data-detail="${Number(job.id)}">বিস্তারিত দেখুন →</button></div>
+    </article>`).join("");
+  document.querySelectorAll("[data-detail]").forEach(btn => btn.addEventListener("click", () => openDetails(Number(btn.dataset.detail))));
+}
+function openDetails(id) {
+  const job = allJobs.find(j => Number(j.id) === id);
+  if(!job) return;
+  $("detailTitle").textContent = job.title || "চাকরির বিস্তারিত";
+  $("detailContent").innerHTML = `
+    <p><b>প্রতিষ্ঠান:</b> ${escapeHTML(job.company)}</p>
+    <p><b>লোকেশন:</b> ${escapeHTML(job.location || "উল্লেখ নেই")}</p>
+    <p><b>ক্যাটাগরি:</b> ${escapeHTML(job.category || "উল্লেখ নেই")}</p>
+    <p><b>বেতন:</b> ${escapeHTML(job.salary || "আলোচনা সাপেক্ষে")}</p>
+    <p><b>চাকরির ধরন:</b> ${escapeHTML(job.job_type || "উল্লেখ নেই")}</p>
+    <p><b>যোগ্যতা:</b> ${escapeHTML(job.qualification || "উল্লেখ নেই")}</p>
+    <p><b>আবেদনের শেষ তারিখ:</b> ${dateText(job.deadline)}</p>
+    <hr style="border:0;border-top:1px solid #e8edf4;margin:17px 0">
+    <h3>চাকরির বিবরণ</h3><p style="white-space:pre-wrap;line-height:1.7">${escapeHTML(job.description || "বিস্তারিত দেওয়া হয়নি।")}</p>
+    ${job.requirements ? `<h3>অতিরিক্ত শর্ত</h3><p style="white-space:pre-wrap;line-height:1.7">${escapeHTML(job.requirements)}</p>` : ""}`;
+  const url = safeHttpUrl(job.application_link);
+  $("detailActions").innerHTML = url ? `<a class="btn btn-primary" href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer">আবেদন করুন ↗</a>` : '<span class="hint">আবেদনের লিংক দেওয়া হয়নি।</span>';
+  showModal("detailsModal");
+}
+
+async function currentUser() {
+  if(!db) return null;
+  const {data,error} = await db.auth.getUser();
+  if(error) return null;
+  return data.user || null;
+}
+async function openAdmin() {
+  requireDb();
+  const user = await currentUser();
+  if(!isAdminUser(user)) {
+    $("adminEmail").value = user?.email || "";
+    $("adminPassword").value = "";
+    showModal("adminLoginModal");
+    return;
+  }
+  await showDashboard(user);
+}
+async function showDashboard(user) {
+  $("adminEmailLabel").textContent = user.email;
+  hideModal("adminLoginModal");
+  showModal("adminModal");
+  await loadAdminJobs();
+}
+async function loadAdminJobs() {
+  const {data,error} = await db.from("jobs").select("*").order("created_at",{ascending:false});
+  if(error) { $("adminJobs").innerHTML = `<tr><td colspan="4">${escapeHTML(error.message)}</td></tr>`; return; }
+  adminJobsCache = data || [];
+  const published = adminJobsCache.filter(j => j.status === "published").length;
+  $("adminTotal").textContent = adminJobsCache.length;
+  $("adminPublished").textContent = published;
+  $("adminPending").textContent = adminJobsCache.length - published;
+  if(!adminJobsCache.length) {
+    $("adminJobs").innerHTML = '<tr><td colspan="4">এখনো কোনো চাকরি যোগ করা হয়নি। Add Job চাপুন।</td></tr>';
+    return;
+  }
+  $("adminJobs").innerHTML = adminJobsCache.map(job => `
+    <tr>
+      <td><b>${escapeHTML(job.title)}</b><br><span class="hint">${escapeHTML(job.company)}</span></td>
+      <td>${escapeHTML(job.location || "—")}</td>
+      <td><span class="status ${job.status === "published" ? "published" : ""}">${job.status === "published" ? "Published" : "Pending"}</span></td>
+      <td>
+        ${job.status === "published" ? "" : `<button class="small-btn approve" data-approve="${Number(job.id)}">Publish</button>`}
+        <button class="small-btn edit" data-edit="${Number(job.id)}">Edit</button>
+        <button class="small-btn delete" data-delete="${Number(job.id)}">Delete</button>
+      </td>
+    </tr>`).join("");
+  document.querySelectorAll("[data-approve]").forEach(b => b.addEventListener("click", () => updateStatus(Number(b.dataset.approve),"published")));
+  document.querySelectorAll("[data-edit]").forEach(b => b.addEventListener("click", () => startEdit(Number(b.dataset.edit))));
+  document.querySelectorAll("[data-delete]").forEach(b => b.addEventListener("click", () => deleteJob(Number(b.dataset.delete))));
+}
+async function login(event) {
+  event.preventDefault();
+  const email = $("adminEmail").value.trim();
+  const password = $("adminPassword").value;
+  if(email.toLowerCase() !== ADMIN_EMAIL.toLowerCase()) { toast("এই ইমেইলটি অ্যাডমিন হিসেবে অনুমোদিত নয়।"); return; }
+  $("loginSubmit").disabled = true; $("loginSubmit").textContent = "Logging in...";
+  const {data,error} = await db.auth.signInWithPassword({email,password});
+  $("loginSubmit").disabled = false; $("loginSubmit").textContent = "Login";
+  if(error) { toast("লগইন হয়নি: " + error.message); return; }
+  if(!isAdminUser(data.user)) { await db.auth.signOut(); toast("এই অ্যাকাউন্টের অ্যাডমিন অনুমতি নেই।"); return; }
+  toast("সফলভাবে লগইন হয়েছে।");
+  await showDashboard(data.user);
+}
+async function logout() {
+  const {error} = await db.auth.signOut();
+  if(error) { toast(error.message); return; }
+  hideModal("adminModal"); toast("লগআউট সম্পন্ন হয়েছে।");
+}
+function resetJobForm() {
+  $("jobForm").reset(); $("jobId").value = ""; editingId = null;
+  $("jobFormTitle").textContent = "নতুন চাকরি যোগ করুন";
+}
+function openNewJob() {
+  resetJobForm(); showModal("jobFormModal");
+}
+function startEdit(id) {
+  const job = adminJobsCache.find(j => Number(j.id) === id);
+  if(!job) return;
+  editingId = id; $("jobId").value = id;
+  $("fTitle").value = job.title || ""; $("fCompany").value = job.company || "";
+  $("fLocation").value = job.location || ""; $("fCategory").value = job.category || "বেসরকারি";
+  $("fSalary").value = job.salary || ""; $("fType").value = job.job_type || "Full-time";
+  $("fQualification").value = job.qualification || ""; $("fDeadline").value = job.deadline || "";
+  $("fUrl").value = job.application_link || ""; $("fDescription").value = job.description || "";
+  $("fRequirements").value = job.requirements || "";
+  $("jobFormTitle").textContent = "চাকরির তথ্য সম্পাদনা করুন";
+  showModal("jobFormModal");
+}
+async function saveJob(event) {
+  event.preventDefault();
+  const urlRaw = $("fUrl").value.trim();
+  const url = urlRaw ? safeHttpUrl(urlRaw) : null;
+  if(urlRaw && !url) { toast("সঠিক http/https আবেদন লিংক দিন।"); return; }
+  const payload = {
+    title:$("fTitle").value.trim(), company:$("fCompany").value.trim(),
+    location:$("fLocation").value.trim() || null, category:$("fCategory").value,
+    salary:$("fSalary").value.trim() || null, job_type:$("fType").value,
+    qualification:$("fQualification").value.trim() || null, deadline:$("fDeadline").value || null,
+    application_link:url, description:$("fDescription").value.trim() || null,
+    requirements:$("fRequirements").value.trim() || null
+  };
+  if(!payload.title || !payload.company) { toast("পদের নাম ও প্রতিষ্ঠানের নাম লিখুন।"); return; }
+  $("saveJobBtn").disabled = true; $("saveJobBtn").textContent = "Saving...";
+  let result;
+  if(editingId) {
+    result = await db.from("jobs").update(payload).eq("id",editingId);
+  } else {
+    payload.status = "pending";
+    result = await db.from("jobs").insert(payload);
+  }
+  $("saveJobBtn").disabled = false; $("saveJobBtn").textContent = "Save Job";
+  if(result.error) { toast("সংরক্ষণ হয়নি: " + result.error.message); return; }
+  hideModal("jobFormModal"); toast(editingId ? "চাকরির তথ্য আপডেট হয়েছে।" : "চাকরি Pending হিসেবে যোগ হয়েছে।");
+  await loadAdminJobs(); await loadPublicJobs();
+}
+async function updateStatus(id,status) {
+  const {error} = await db.from("jobs").update({status}).eq("id",id);
+  if(error) { toast("আপডেট হয়নি: " + error.message); return; }
+  toast("চাকরি Published হয়েছে।"); await loadAdminJobs(); await loadPublicJobs();
+}
+async function deleteJob(id) {
+  if(!confirm("এই চাকরির বিজ্ঞপ্তিটি স্থায়ীভাবে মুছে ফেলবেন?")) return;
+  const {error} = await db.from("jobs").delete().eq("id",id);
+  if(error) { toast("মুছে ফেলা যায়নি: " + error.message); return; }
+  toast("চাকরিটি মুছে ফেলা হয়েছে।"); await loadAdminJobs(); await loadPublicJobs();
+}
+
+$("adminOpenBtn").addEventListener("click", async () => {
+  try { await openAdmin(); } catch(e) { toast(e.message); }
+});
+$("loginForm").addEventListener("submit", login);
+$("logoutBtn").addEventListener("click", logout);
+$("addJobBtn").addEventListener("click", openNewJob);
+$("jobForm").addEventListener("submit", saveJob);
+$("searchBtn").addEventListener("click", renderJobs);
+$("keyword").addEventListener("input", renderJobs);
+$("location").addEventListener("input", renderJobs);
+$("refreshBtn").addEventListener("click", loadPublicJobs);
+document.querySelectorAll("[data-category]").forEach(btn => btn.addEventListener("click", () => {
+  $("keyword").value = btn.dataset.category; $("location").value = ""; renderJobs();
+  $("jobs").scrollIntoView({behavior:"smooth"});
+}));
+
+(async function init() {
+  if(!window.supabase || !window.supabase.createClient) {
+    $("jobList").innerHTML = '<div class="empty"><strong>সংযোগ তৈরি হয়নি</strong>ইন্টারনেট সংযোগ পরীক্ষা করে পেজটি আবার খুলুন।</div>'; return;
+  }
+  if(!SUPABASE_PUBLISHABLE_KEY || SUPABASE_PUBLISHABLE_KEY === "sb_publishable_WxsInKCsVK2p1tENEMG2zw_I9Cr1vit) {
+    $("jobList").innerHTML = '<div class="empty"><strong>একটি ছোট সেটআপ বাকি আছে</strong>কোডের SUPABASE_PUBLISHABLE_KEY লাইনে আপনার Publishable Key বসান। Secret key ব্যবহার করবেন না।</div>';
+    return;
+  }
+  try {
+    db = window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);
+    await loadPublicJobs();
+    const user = await currentUser();
+    if(user && isAdminUser(user)) { /* Session is retained by Supabase; admin opens dashboard on demand. */ }
+  } catch(e) {
+    $("jobList").innerHTML = '<div class="empty"><strong>Supabase সংযোগে সমস্যা</strong>'+escapeHTML(e.message)+'</div>';
+  }
+})();
 </script>
-</body></html>
+</body>
+</html>
